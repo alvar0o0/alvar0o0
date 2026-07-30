@@ -1,30 +1,8 @@
-# Hi there, I'm Álvaro 👋
++ infra: omarchy * android * headless server * tailscale
++ cli: ghostty * tmux * lazyvim * termux
++ ops: python * bash * sqlite * ssh * markdown
++ ai: antigravity cli * gemma
++ signal: financial operations * trading * data & systems exploration
++ noise: strength & mobility * sea * food * sci-fi * watch-sports
 
-## 💼 Finance Professional | 🐍 Python Developer
-
-Finance professional leveraging Python and AI for financial processes.
-
-### 🔧 Technologies I use:
-- Python (Pandas, NumPy, Matplotlib, Scikit-learn)
-- Jupyter Notebooks
-- Financial Data Analysis & Modeling
-- Process Automation & AI Integration
-
-### 📊 Featured Projects:
-- 🔄 Migrating my financial analysis projects to GitHub
-- 📈 Financial data analysis and visualization
-- 🤖 Automated financial reporting scripts
-- 🧠 AI-powered financial process optimization
-
-### 💡 Focus Areas:
-- Financial Analysis & Modeling
-- Process Automation in Finance
-- AI/ML Applications in Financial Services
-- Data-Driven Decision Making
-
-### 📫 Contact:
-- GitHub: [@alvar0o0](https://github.com/alvar0o0)
-- Santiago, Chile 🇨🇱
-
----
-⭐ *Bridging finance and technology, one script at a time*
+Alvaro Ortiz Fredes
